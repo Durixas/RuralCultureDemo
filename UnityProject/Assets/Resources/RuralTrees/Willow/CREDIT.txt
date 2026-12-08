@@ -1,0 +1,8 @@
+Weeping Willow — Wolfram Diestel; simplified by Emmanuel Puybaret.
+From the Sweet Home 3D 3D model library: https://www.sweethome3d.com/free-3d-models/
+Original OBJ and MTL: https://www.sweethome3d.com/wp-content/themes/sweet-home-3d/theme/assets/models/contributions/weepingWillow.zip
+
+This adaptation is distributed under the Creative Commons Attribution 3.0 Unported license, as permitted as an option in the original model's OBJ and MTL headers.
+License: https://creativecommons.org/licenses/by/3.0/
+
+Changes for the rural village demo: triangulated and normalized the original mesh, generated normals and texture coordinates, simplified branches and sampled original leaf meshes into three geometry LODs. Wood and leaf surface color textures are reused from the separately credited Poly Haven tree assets under CC0.

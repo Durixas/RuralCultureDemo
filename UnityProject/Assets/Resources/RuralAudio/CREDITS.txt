@@ -1,0 +1,21 @@
+Rural Culture Demo | Audio credits
+
+Pingsha Luoyan (平沙落雁, Wild Geese Descending on the Sandbank)
+Traditional guqin piece from the Jiao'an Qinpu (1868), performed and
+recorded by Charlie Huang on April 23, 2006. Used as Music/Rainlane.
+The game edit trims the recording ends, filters low-frequency rumble,
+adjusts dynamics and level, and fades the loop boundary.
+Source https://commons.wikimedia.org/wiki/File:Pingsha_Luoyan.ogg
+License CC BY 2.5 https://creativecommons.org/licenses/by/2.5/
+
+Fantozzi's Footsteps (Grass/Sand & Stone) by Fantozzi
+Sliced and shared by qubodup. The demo uses six stone steps and six sand steps
+under Steps/Stone and Steps/Earth, with mono conversion and level matching.
+Source https://opengameart.org/content/fantozzis-footsteps-grasssand-stone
+License CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/
+
+Steps in wood floor by mikeask
+Used under Steps/Wood. This recording was cut into seven separate footfalls
+with short fades, mono conversion, and level matching.
+Source https://opengameart.org/content/steps-in-wood-floor
+License CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/

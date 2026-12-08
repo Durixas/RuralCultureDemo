@@ -1,0 +1,51 @@
+Third-party architectural meshes used in the rural village demo
+
+Tea House Facade by Grab3D
+Source: https://grab3d.com/models/buildings/tea-house-front/
+License: CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/)
+Used in ShopDoor, ShopWindow and SilkLantern. Isolated existing door, window
+and lantern meshes from the GLB. Mirrored the movable door leaf to form a pair
+and adapted the colors for the scene. Detailed/TeaHouse keeps the complete
+building, including the veranda, eaves, roof tiles, windows, door and table.
+The original potted topiary, graphic medallion and three-panel curtain were
+removed. The remaining geometry was cleaned up for gameplay. Identical
+triangles were removed and covered portions of overlapping faces were clipped
+and retriangulated. The exported mesh has 34,933 triangles and keeps the
+original 2048 x 2048 color and normal maps.
+
+Noodle Shop Front by Grab3D
+Source: https://grab3d.com/models/buildings/noodle-shop-front/
+License: CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/)
+Used in Detailed/TimberShop. Isolated the building's timber shell, roof,
+closed door and hanging lantern fittings. Omitted the shop insignia, cloth
+signage and display props. Retained 22,108 of the original 36,646 triangles and
+the original 2048 x 2048 color and normal texture maps. Scaled and colored the
+parts to fit several village storefronts.
+
+The teahouse and timber storefronts use scene-specific gray ceramic roofing
+and faded wood colors. Their original textures are blended at render time with
+the CC0 plaster, timber and roofing scans already used by RuralRealism. Those
+source credits are recorded with the RuralRealism assets.
+
+Chinese Courtyard House by Mint
+Source: https://mint.gg/free-3d-models/chinese-courtyard-house
+License: CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/)
+Used in Detailed/CourtyardHouse. Converted the complete 19,856-triangle model
+to OBJ, kept the original 2048 x 2048 color and normal maps, and fitted the
+model to the scene. Mint generated this asset and published it under CC0.
+
+Water Town House by vinish.dev
+Source: https://vinish.dev/free-3d-models/chinese-buildings#water-town-house
+License: Creative Commons Attribution 4.0 International (https://creativecommons.org/licenses/by/4.0/)
+Used in TownShutter, TownWindow and WaterTownRoof. Extracted the plank shutters,
+wooden lattice and paper infill, tiled roof, rafters, roof ridge and gable infills.
+Converted these parts to OBJ, changed their scale and scene materials, and retained
+the accompanying source texture maps where applicable.
+
+Latticed Screen Door Set and Bracket Set Cluster by 3D Assets (3DAssets.dev)
+Sources:
+https://3dassets.dev/assets/imperial-china-palace-and-garden-latticed-screen-door--252408e2
+https://3dassets.dev/assets/imperial-china-palace-and-garden-bracket-set-cluster-16f17a49
+License: CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/)
+Used in HallDoor and HallBracket. Preserved the modeled shapes, baked the door
+in its closed pose, converted the meshes to OBJ, and applied the village timber finish.
