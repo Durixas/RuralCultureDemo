@@ -22,12 +22,37 @@ public sealed class RuralDemoBuild : IPreprocessBuildWithReport
 
     public static void BuildWindowsFromCommandLine()
     {
+        BuildWindows(CommandLineOutput());
+    }
+
+    public static void BuildWebFromCommandLine()
+    {
+        string folder = CommandLineOutput();
+        Directory.CreateDirectory(folder);
+        PlayerSettings.WebGL.compressionFormat = WebGLCompressionFormat.Disabled;
+        PlayerSettings.WebGL.decompressionFallback = false;
+        PlayerSettings.WebGL.dataCaching = false;
+        PlayerSettings.WebGL.threadsSupport = false;
+
+        var settings = new BuildPlayerOptions
+        {
+            scenes = new[] { DemoScene },
+            locationPathName = folder,
+            target = BuildTarget.WebGL
+        };
+        BuildReport report = BuildPipeline.BuildPlayer(settings);
+        if (report.summary.result != BuildResult.Succeeded)
+            throw new BuildFailedException($"Web player build: {report.summary.result}.");
+    }
+
+    private static string CommandLineOutput()
+    {
         string[] args = Environment.GetCommandLineArgs();
         int index = Array.IndexOf(args, "-ruralBuildOutput");
         if (index < 0 || index + 1 >= args.Length)
             throw new BuildFailedException("Specify -ruralBuildOutput followed by an output directory.");
 
-        BuildWindows(args[index + 1]);
+        return args[index + 1];
     }
 
     private static void BuildWindows(string folder)

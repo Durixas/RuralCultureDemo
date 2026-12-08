@@ -17,5 +17,11 @@ public sealed class VillageAudioImport : AssetPostprocessor
         settings.compressionFormat = music ? AudioCompressionFormat.Vorbis : AudioCompressionFormat.PCM;
         settings.quality = music ? .72f : 1f;
         importer.defaultSampleSettings = settings;
+
+        if (music)
+        {
+            settings.loadType = AudioClipLoadType.CompressedInMemory;
+            importer.SetOverrideSampleSettings("WebGL", settings);
+        }
     }
 }
